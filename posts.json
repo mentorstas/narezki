@@ -474,21 +474,6 @@
   "text": "Начинающий, опытный или гигант SQL? Проверь себя 👀\n\nТри уровня запросов, от простого SELECT до оконных функций. Листай и честно напиши, на каком застрял. Сохраняй, пригодится на собесе.\n\n#qa #sql #тестировщик #айти #собеседование"
  },
  {
-  "key": "tiktok-kar_03",
-  "network": "tiktok",
-  "channelId": "6b2a30d601be4a856cadaf13",
-  "dueAt": "2026-12-29T14:30:00+03:00",
-  "images": [
-   "https://mentorstas.github.io/narezki/kar_03_01.jpg",
-   "https://mentorstas.github.io/narezki/kar_03_02.jpg",
-   "https://mentorstas.github.io/narezki/kar_03_03.jpg",
-   "https://mentorstas.github.io/narezki/kar_03_04.jpg",
-   "https://mentorstas.github.io/narezki/kar_03_05.jpg"
-  ],
-  "title": "SQL, какой у тебя уровень",
-  "text": "Начинающий, опытный или гигант SQL? Пиши свой уровень в комментах 👀 #qa #sql #тестировщик #айти #собеседование"
- },
- {
   "key": "instagram-anim_16",
   "network": "instagram",
   "channelId": "6b2a316901be4a856cadbd06",
@@ -545,17 +530,6 @@
   "text": "Когда откликаться, а когда лучше готовиться? 📅\n\nСобрал весь год по месяцам, когда нанимают активно, а когда ответа можно ждать неделями. Сохраняй и откликайся вовремя.\n\n#qa #поискработы #тестировщик #айти #карьеравit"
  },
  {
-  "key": "tiktok-kar_02",
-  "network": "tiktok",
-  "channelId": "6b2a30d601be4a856cadaf13",
-  "dueAt": "2026-12-30T14:30:00+03:00",
-  "images": [
-   "https://mentorstas.github.io/narezki/kar_02_01.jpg"
-  ],
-  "title": "Лучшие месяцы для поиска работы в IT",
-  "text": "Лучшие и худшие месяцы для поиска работы в IT. Сохраняй! 📅 #qa #поискработы #тестировщик #айти #карьера"
- },
- {
   "key": "instagram-anim_18",
   "network": "instagram",
   "channelId": "6b2a316901be4a856cadbd06",
@@ -597,22 +571,6 @@
   ],
   "title": "Нейросети, которые реально помогают в тестировании",
   "text": "Какая нейронка реально помогает тестировщику? 🤖\n\nChatGPT, Claude, Cursor, Copilot и DeepSeek. Коротко о том, что кому лучше отдавать, тест-кейсы, требования, автотесты или SQL.\n\n#qa #нейросети #chatgpt #тестировщик #айти"
- },
- {
-  "key": "tiktok-kar_04",
-  "network": "tiktok",
-  "channelId": "6b2a30d601be4a856cadaf13",
-  "dueAt": "2026-12-31T14:30:00+03:00",
-  "images": [
-   "https://mentorstas.github.io/narezki/kar_04_01.jpg",
-   "https://mentorstas.github.io/narezki/kar_04_02.jpg",
-   "https://mentorstas.github.io/narezki/kar_04_03.jpg",
-   "https://mentorstas.github.io/narezki/kar_04_04.jpg",
-   "https://mentorstas.github.io/narezki/kar_04_05.jpg",
-   "https://mentorstas.github.io/narezki/kar_04_06.jpg"
-  ],
-  "title": "Нейросети, которые реально помогают в тестировании",
-  "text": "Какая нейронка реально помогает тестировщику? А ты какой пользуешься? 🤖 #qa #нейросети #chatgpt #тестировщик #айти"
  },
  {
   "key": "instagram-anim_20",
@@ -658,22 +616,6 @@
   "text": "Эти профессии никуда не делись, но работают там уже по-другому 🤖\n\nТехподдержка, фронтенд, ручное тестирование и дизайн. Как было раньше, как стало и за что теперь ценят людей.\n\n#qa #ии #itпрофессии #тестировщик #айти"
  },
  {
-  "key": "tiktok-kar_01",
-  "network": "tiktok",
-  "channelId": "6b2a30d601be4a856cadaf13",
-  "dueAt": "2027-01-01T14:30:00+03:00",
-  "images": [
-   "https://mentorstas.github.io/narezki/kar_01_01.jpg",
-   "https://mentorstas.github.io/narezki/kar_01_02.jpg",
-   "https://mentorstas.github.io/narezki/kar_01_03.jpg",
-   "https://mentorstas.github.io/narezki/kar_01_04.jpg",
-   "https://mentorstas.github.io/narezki/kar_01_05.jpg",
-   "https://mentorstas.github.io/narezki/kar_01_06.jpg"
-  ],
-  "title": "Профессии в IT, которые ИИ изменил сильнее всего",
-  "text": "Как было и как стало. Четыре профессии в IT, которые ИИ изменил сильнее всего 🤖 #qa #ии #itпрофессии #тестировщик #айти"
- },
- {
   "key": "instagram-anim_19",
   "network": "instagram",
   "channelId": "6b2a316901be4a856cadbd06",
@@ -715,22 +657,6 @@
   ],
   "title": "Как устроиться в IT, все этапы",
   "text": "Откликнулся на вакансию. А что дальше? 👀\n\nЧат, скрининг, техсобес и финал с руководителем. Что проверяют на каждом этапе и где решается, возьмут тебя или нет.\n\n#qa #собеседование #поискработы #тестировщик #карьеравit"
- },
- {
-  "key": "tiktok-kar_05",
-  "network": "tiktok",
-  "channelId": "6b2a30d601be4a856cadaf13",
-  "dueAt": "2027-01-02T14:30:00+03:00",
-  "images": [
-   "https://mentorstas.github.io/narezki/kar_05_01.jpg",
-   "https://mentorstas.github.io/narezki/kar_05_02.jpg",
-   "https://mentorstas.github.io/narezki/kar_05_03.jpg",
-   "https://mentorstas.github.io/narezki/kar_05_04.jpg",
-   "https://mentorstas.github.io/narezki/kar_05_05.jpg",
-   "https://mentorstas.github.io/narezki/kar_05_06.jpg"
-  ],
-  "title": "Как устроиться в IT, все этапы",
-  "text": "Все этапы от отклика до оффера. На каком застрял ты? 👀 #qa #собеседование #поискработы #тестировщик #айти"
  },
  {
   "key": "instagram-anim_21",
