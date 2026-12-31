@@ -54,15 +54,6 @@
   "text": "Увидел баг, накидал себе в телегу как попало, без абзацев. Дальше нейронка собирает из этого нормальный баг-репорт по моему шаблону. Но сначала её придётся поднастроить, врать не буду. А ты баг-репорты руками пишешь или уже нет?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-05_bagreport",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2026-12-22T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/05_bagreport.mp4",
-  "title": "Баг-репорты за меня пишет нейронка",
-  "text": "Увидел баг, накидал себе в телегу как попало, без абзацев. Дальше нейронка собирает из этого нормальный баг-репорт по моему шаблону. Но сначала её придётся поднастроить, врать не буду. А ты баг-репорты руками пишешь или уже нет?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
   "key": "instagram-mem_06",
   "network": "instagram",
   "channelId": "6b2a316901be4a856cadbd06",
@@ -115,15 +106,6 @@
   "video": "https://mentorstas.github.io/narezki/02_kogo_zamenit.mp4",
   "title": "Кого из тестировщиков ИИ реально заменит",
   "text": "Неприятное для ручных тестировщиков. Если ты только гоняешь регресс по готовым сценариям, нейронка это тоже умеет. Следом идут автотестеры, которые просто переводят инструкцию в код. Узнал свою работу? Пиши честно.\n\n#тестировщик #qa #айти #вайти #itpunk"
- },
- {
-  "key": "youtube-02_kogo_zamenit",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2026-12-23T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/02_kogo_zamenit.mp4",
-  "title": "Кого из тестировщиков ИИ реально заменит",
-  "text": "Неприятное для ручных тестировщиков. Если ты только гоняешь регресс по готовым сценариям, нейронка это тоже умеет. Следом идут автотестеры, которые просто переводят инструкцию в код. Узнал свою работу? Пиши честно.\n\n#shorts #тестировщик #qa #айти #itpunk"
  },
  {
   "key": "instagram-mem_05",
@@ -180,15 +162,6 @@
   "text": "Все тесты зелёные, выкатываемся. А потом вся команда перерабатывает, потому что нормально никто не проверил. Человека можно оштрафовать или уволить. Нейронку можно только поругать в чатике. Кто у вас виноват, когда баг уехал на прод?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-01_test_nachalnik_cvetokor",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2026-12-24T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/01_test_nachalnik_cvetokor.mp4",
-  "title": "Начальник уволил всех и оставил нейросеть",
-  "text": "Все тесты зелёные, выкатываемся. А потом вся команда перерабатывает, потому что нормально никто не проверил. Человека можно оштрафовать или уволить. Нейронку можно только поругать в чатике. Кто у вас виноват, когда баг уехал на прод?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
   "key": "instagram-mem_02",
   "network": "instagram",
   "channelId": "6b2a316901be4a856cadbd06",
@@ -241,15 +214,6 @@
   "video": "https://mentorstas.github.io/narezki/06_4_zadachi.mp4",
   "title": "4 задачи тестировщика, которые отдай нейронке",
   "text": "Тест-кейсы и чек-листы. Анализ требований. Тестовые данные, это мой любимый пункт. Логи и баг-репорты. Только перепроверять за ней всё равно тебе. Что ты уже отдал нейронке?\n\n#тестировщик #qa #айти #вайти #itpunk"
- },
- {
-  "key": "youtube-06_4_zadachi",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2026-12-25T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/06_4_zadachi.mp4",
-  "title": "4 задачи тестировщика, которые отдай нейронке",
-  "text": "Тест-кейсы и чек-листы. Анализ требований. Тестовые данные, это мой любимый пункт. Логи и баг-репорты. Только перепроверять за ней всё равно тебе. Что ты уже отдал нейронке?\n\n#shorts #тестировщик #qa #айти #itpunk"
  },
  {
   "key": "instagram-mem_09",
@@ -306,15 +270,6 @@
   "text": "В комментариях пишут, что ИИ всех заменил и пора идти в сварщики. А по World Quality Report на всю компанию его внедрили только 15%. Вакансий станет меньше, это реально. Но ручное тестирование за пять лет вряд ли исчезнет. Согласен или я слишком добрый?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-03_15_procentov",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2026-12-26T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/03_15_procentov.mp4",
-  "title": "Заберёт ли ИИ работу у тестировщика?",
-  "text": "В комментариях пишут, что ИИ всех заменил и пора идти в сварщики. А по World Quality Report на всю компанию его внедрили только 15%. Вакансий станет меньше, это реально. Но ручное тестирование за пять лет вряд ли исчезнет. Согласен или я слишком добрый?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
   "key": "instagram-mem_07",
   "network": "instagram",
   "channelId": "6b2a316901be4a856cadbd06",
@@ -369,15 +324,6 @@
   "text": "Те, кто шарит в продукте и понимает, где бизнес потеряет деньги. И те, кто придумывает проверки, до которых нейронка не додумалась. Какая самая странная проверка у тебя находила баг?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-07_kto_proderzhitsya",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2026-12-27T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/07_kto_proderzhitsya.mp4",
-  "title": "Какие тестировщики продержатся дольше всех",
-  "text": "Те, кто шарит в продукте и понимает, где бизнес потеряет деньги. И те, кто придумывает проверки, до которых нейронка не додумалась. Какая самая странная проверка у тебя находила баг?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
   "key": "instagram-mem_04",
   "network": "instagram",
   "channelId": "6b2a316901be4a856cadbd06",
@@ -430,15 +376,6 @@
   "video": "https://mentorstas.github.io/narezki/04_vazhnaya_knopka.mp4",
   "title": "Почему ИИ не заменит тестировщика",
   "text": "Одна кнопка приносит бизнесу большие деньги. Другая вообще никому не нужна. Нейронка этого не знает и проверяет всё подряд. Приоритеты расставляешь ты. Какая кнопка у вас на проекте самая важная?\n\n#тестировщик #qa #айти #вайти #itpunk"
- },
- {
-  "key": "youtube-04_vazhnaya_knopka",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2026-12-28T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/04_vazhnaya_knopka.mp4",
-  "title": "Почему ИИ не заменит тестировщика",
-  "text": "Одна кнопка приносит бизнесу большие деньги. Другая вообще никому не нужна. Нейронка этого не знает и проверяет всё подряд. Приоритеты расставляешь ты. Какая кнопка у вас на проекте самая важная?\n\n#shorts #тестировщик #qa #айти #itpunk"
  },
  {
   "key": "instagram-mem_03",
@@ -510,15 +447,6 @@
   "text": "Не бойся нейронок, их нужно оседлать. Разбирайся в продукте. Учи технологии глубже, чем DevTools. И придумывай проверки, которых у нейронки нет. Пять своих необычных лучше пятидесяти очевидных. С чего начнёшь?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-08_chto_delat",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2026-12-29T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/08_chto_delat.mp4",
-  "title": "Что делать ручному тестировщику, пока не заменил ИИ",
-  "text": "Не бойся нейронок, их нужно оседлать. Разбирайся в продукте. Учи технологии глубже, чем DevTools. И придумывай проверки, которых у нейронки нет. Пять своих необычных лучше пятидесяти очевидных. С чего начнёшь?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
   "key": "instagram-kar_02",
   "network": "instagram",
   "channelId": "6b2a316901be4a856cadbd06",
@@ -546,15 +474,6 @@
   "video": "https://mentorstas.github.io/narezki/anim_18.mp4",
   "title": "Нейросеть удалила базу и соврала",
   "text": "Ей прямо запретили что-то менять. Она всё равно полезла. Ты бы пустил нейронку к себе в рабочую базу?\n\n#тестировщик #qa #айти #вайти #itpunk"
- },
- {
-  "key": "youtube-anim_01",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2026-12-30T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_01.mp4",
-  "title": "Как работает API за 30 секунд",
-  "text": "API это правила, по которым программы общаются между собой. Открыл погоду, приложение сходило на сервер и принесло прогноз. Сохрани, на собесе про это спросят.\n\n#shorts #тестировщик #qa #айти #itpunk"
  },
  {
   "key": "instagram-kar_04",
@@ -591,13 +510,40 @@
   "text": "Десять мест и больше девятисот заявок. Отправь тому, кто думает, что ему уже поздно.\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-anim_02",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
+  "key": "instagram-mem_13",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
   "dueAt": "2026-12-31T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_02.mp4",
-  "title": "Frontend и backend простыми словами",
-  "text": "Каталог, кнопки и корзина это frontend. Наличие, цена и заказ это backend. Где, по-твоему, багов больше?\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "video": "https://mentorstas.github.io/narezki/mem_13.mp4",
+  "title": "Нет денег на повышение, зато есть на корпоратив",
+  "text": "На корпоратив нашли, на повышение нет. У вас так же?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_13",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2026-12-31T19:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_13.mp4",
+  "title": "Нет денег на повышение, зато есть на корпоратив",
+  "text": "На корпоратив нашли, на повышение нет. У вас так же?\n\n#тестировщик #qa #айти #вайти #itpunk"
+ },
+ {
+  "key": "instagram-mem_21",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-01T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_21.mp4",
+  "title": "Безработный айтишник на новогодних праздниках",
+  "text": "У кого-то выходные до января, а у кого-то с сентября. Ты в какой команде?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_21",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-01T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_21.mp4",
+  "title": "Безработный айтишник на новогодних праздниках",
+  "text": "У кого-то выходные до января, а у кого-то с сентября. Ты в какой команде?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-kar_01",
@@ -634,13 +580,22 @@
   "text": "Никому не сказал, а собесы проходил блестяще. Жулик или красавчик?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-anim_04",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-01T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_04.mp4",
-  "title": "Что такое сервер и где он стоит",
-  "text": "Облако это не что-то в небе. Это обычные компьютеры в большом здании, и твои фотки лежат там. Знал?\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_10",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-02T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_10.mp4",
+  "title": "Весь год работал ради новогодней премии",
+  "text": "Весь год ждал премию, получил кружку. А тебе что подарили?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_10",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-02T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_10.mp4",
+  "title": "Весь год работал ради новогодней премии",
+  "text": "Весь год ждал премию, получил кружку. А тебе что подарили?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-kar_05",
@@ -677,13 +632,22 @@
   "text": "Университет отстранил, а инвесторы дали денег. А ты бы списал на собесе?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-anim_06",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-02T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_06.mp4",
-  "title": "Клиент-серверная архитектура за 30 секунд",
-  "text": "Клиент просит, сервер отвечает. Всё, вот и вся суть. Сохрани перед собесом.\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_15",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-03T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_15.mp4",
+  "title": "Уволился, чтобы найти работу получше",
+  "text": "Уволился, чтобы найти получше. Ты бы вернулся на старую работу?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_15",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-03T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_15.mp4",
+  "title": "Уволился, чтобы найти работу получше",
+  "text": "Уволился, чтобы найти получше. Ты бы вернулся на старую работу?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-anim_13",
@@ -704,13 +668,22 @@
   "text": "Возможно, твоё резюме даже никто не открывал. Сколько отказов у тебя уже накопилось?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-anim_05",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-03T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_05.mp4",
-  "title": "Что такое JSON простыми словами",
-  "text": "Имя, возраст, статус аккаунта. Приложения передают это друг другу обычным текстом с понятной структурой. Сохрани, пригодится в Postman.\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_20",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-04T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_20.mp4",
+  "title": "Устроился на удалёнку и забыл, как выглядит улица",
+  "text": "Когда ты последний раз выходил на улицу? Пиши честно.\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_20",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-04T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_20.mp4",
+  "title": "Устроился на удалёнку и забыл, как выглядит улица",
+  "text": "Когда ты последний раз выходил на улицу? Пиши честно.\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-anim_12",
@@ -731,13 +704,22 @@
   "text": "Заказать тысячу пицц и дважды нажать «Оплатить». Работа такая. А ты что ломал в приложениях?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-anim_03",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-04T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_03.mp4",
-  "title": "Как работают нейросети за 30 секунд",
-  "text": "Ей показали кучу котов, и она научилась замечать уши, глаза и морду. С текстом похожая история, она предсказывает продолжение. Что объяснить следующим?\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_17",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-05T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_17.mp4",
+  "title": "Коллеги обещают не беспокоить в отпуске",
+  "text": "«Мы тебя не побеспокоим». Сколько продержались твои?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_17",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-05T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_17.mp4",
+  "title": "Коллеги обещают не беспокоить в отпуске",
+  "text": "«Мы тебя не побеспокоим». Сколько продержались твои?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-anim_10",
@@ -758,13 +740,22 @@
   "text": "Сообщение не летит напрямую с телефона на телефон. Знал?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-mem_yt_08",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-05T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/mem_yt_08.mp4",
-  "title": "Разраб просит не заводить баг",
-  "text": "Он обещал исправить по-тихому. Не успел. А ты заводишь или прикрываешь?\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_11",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-06T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_11.mp4",
+  "title": "HR ведёт себя так, будто я пришёл свататься",
+  "text": "Пришёл на собес, а попал на смотрины. Было такое?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_11",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-06T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_11.mp4",
+  "title": "HR ведёт себя так, будто я пришёл свататься",
+  "text": "Пришёл на собес, а попал на смотрины. Было такое?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-anim_09",
@@ -785,13 +776,22 @@
   "text": "Закрыл сайт, выключил комп, а кроссовки всё ещё в корзине. Сколько у тебя там лежит и ждёт зарплаты?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-mem_yt_06",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-06T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/mem_yt_06.mp4",
-  "title": "Попросил 300к на позицию тимлида",
-  "text": "Сколько попросил на последнем собесе ты? Пиши честно.\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_19",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-07T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_19.mp4",
+  "title": "HR спрашивает, почему я выбрал их компанию",
+  "text": "Почему выбрал именно нас? Что ты на это отвечаешь?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_19",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-07T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_19.mp4",
+  "title": "HR спрашивает, почему я выбрал их компанию",
+  "text": "Почему выбрал именно нас? Что ты на это отвечаешь?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-anim_14",
@@ -812,13 +812,22 @@
   "text": "Один знает больше, другой умеет про это рассказать. Кого бы взял ты?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-mem_yt_05",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-07T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/mem_yt_05.mp4",
-  "title": "Мы одна большая семья",
-  "text": "До первого сокращения расходов. Тебе такое на собесе говорили?\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_16",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-08T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_16.mp4",
+  "title": "Нет бюджета на повышение, но есть вакансия",
+  "text": "Бюджета нет, а вакансия есть. Уйдёшь или останешься?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_16",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-08T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_16.mp4",
+  "title": "Нет бюджета на повышение, но есть вакансия",
+  "text": "Бюджета нет, а вакансия есть. Уйдёшь или останешься?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-anim_11",
@@ -839,13 +848,22 @@
   "text": "Проверить вообще всё невозможно, поэтому сначала смотрят самое важное. Какой баг бесит тебя больше всего?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-mem_yt_02",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-08T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/mem_yt_02.mp4",
-  "title": "ИИ заменил тестировщиков",
-  "text": "Тестировщик в это время. На скольких работах сидишь ты?\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_14",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-09T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_14.mp4",
+  "title": "Я на испытательном сроке и через день после",
+  "text": "Испытательный пройден, можно выдохнуть. Узнал себя?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_14",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-09T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_14.mp4",
+  "title": "Я на испытательном сроке и через день после",
+  "text": "Испытательный пройден, можно выдохнуть. Узнал себя?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-anim_07",
@@ -866,13 +884,22 @@
   "text": "Сколько ты уже учишься сам? Пиши честно.\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-mem_yt_09",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-09T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/mem_yt_09.mp4",
-  "title": "Разраб и QA спорят, кто виноват в баге",
-  "text": "А аналитик молча наблюдает. Отметь своего аналитика.\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_18",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-10T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_18.mp4",
+  "title": "Компания сократила половину сотрудников",
+  "text": "Работы стало вдвое больше, а зарплата та же. Знакомо?\n\n#тестирование #тестировщик #qa #айти #itpunk"
+ },
+ {
+  "key": "tiktok-mem_18",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-10T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_18.mp4",
+  "title": "Компания сократила половину сотрудников",
+  "text": "Работы стало вдвое больше, а зарплата та же. Знакомо?\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
   "key": "instagram-anim_08",
@@ -893,156 +920,21 @@
   "text": "Вся информация есть в открытом доступе. Тогда за что платят? Ответ в ролике.\n\n#тестировщик #qa #айти #вайти #itpunk"
  },
  {
-  "key": "youtube-mem_yt_07",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-10T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/mem_yt_07.mp4",
-  "title": "Компания запретила ChatGPT и сделала свою нейросеть",
-  "text": "Зато своя, внутренняя. У вас на работе разрешают нейронки?\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "instagram-mem_12",
+  "network": "instagram",
+  "channelId": "6b2a316901be4a856cadbd06",
+  "dueAt": "2027-01-11T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_12.mp4",
+  "title": "Когда стал незаменимым сотрудником",
+  "text": "Ноут в отпуск берёшь или оставляешь дома?\n\n#тестирование #тестировщик #qa #айти #itpunk"
  },
  {
-  "key": "youtube-mem_yt_04",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-11T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/mem_yt_04.mp4",
-  "title": "Мальчик и мужчина в IT",
-  "text": "Один два года учится, другой уже работает. Ты кто из них?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-mem_yt_03",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-12T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/mem_yt_03.mp4",
-  "title": "Все осуждают накрутку опыта в IT",
-  "text": "Кроме тех, кто на ней зарабатывает. Ты за или против?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_15",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-13T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_15.mp4",
-  "title": "Бот пообещал скидку, а платить отказались",
-  "text": "Компания сказала суду, что бот отвечает за себя сам. Кто виноват, бот или тот, кто его не проверил?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_16",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-14T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_16.mp4",
-  "title": "Начальник получил отказ в своей же компании",
-  "text": "Три месяца ему говорили, что нормальных кандидатов нет. А отсеивал всех фильтр. Тебе отказ прилетал за секунды?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_18",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-15T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_18.mp4",
-  "title": "Нейросеть удалила базу и соврала",
-  "text": "Ей прямо запретили что-то менять. Она всё равно полезла. Ты бы пустил нейронку к себе в рабочую базу?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_20",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-16T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_20.mp4",
-  "title": "Шахтёров уволили, и они пошли в айти",
-  "text": "Десять мест и больше девятисот заявок. Отправь тому, кто думает, что ему уже поздно.\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_19",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-17T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_19.mp4",
-  "title": "Он работал сразу в нескольких компаниях",
-  "text": "Никому не сказал, а собесы проходил блестяще. Жулик или красавчик?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_21",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-18T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_21.mp4",
-  "title": "Его наказали за шпаргалку на собесах и дали 5 миллионов",
-  "text": "Университет отстранил, а инвесторы дали денег. А ты бы списал на собесе?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_13",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-19T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_13.mp4",
-  "title": "Откликнулся и сразу получил отказ",
-  "text": "Возможно, твоё резюме даже никто не открывал. Сколько отказов у тебя уже накопилось?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_12",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-20T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_12.mp4",
-  "title": "Зачем тестировщики ломают приложения",
-  "text": "Заказать тысячу пицц и дважды нажать «Оплатить». Работа такая. А ты что ломал в приложениях?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_10",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-21T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_10.mp4",
-  "title": "Что происходит, когда ты нажимаешь «Отправить»",
-  "text": "Сообщение не летит напрямую с телефона на телефон. Знал?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_09",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-22T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_09.mp4",
-  "title": "Как сайты запоминают тебя",
-  "text": "Закрыл сайт, выключил комп, а кроссовки всё ещё в корзине. Сколько у тебя там лежит и ждёт зарплаты?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_14",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-23T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_14.mp4",
-  "title": "Почему на работу берут тех, кто знает меньше тебя",
-  "text": "Один знает больше, другой умеет про это рассказать. Кого бы взял ты?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_11",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-24T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_11.mp4",
-  "title": "Почему приложения выпускают с багами",
-  "text": "Проверить вообще всё невозможно, поэтому сначала смотрят самое важное. Какой баг бесит тебя больше всего?\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_07",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-25T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_07.mp4",
-  "title": "Сколько времени ты теряешь, обучаясь самостоятельно",
-  "text": "Сколько ты уже учишься сам? Пиши честно.\n\n#shorts #тестировщик #qa #айти #itpunk"
- },
- {
-  "key": "youtube-anim_08",
-  "network": "youtube",
-  "channelId": "6b2a319d01be4a856cadbfab",
-  "dueAt": "2027-01-26T19:00:00+03:00",
-  "video": "https://mentorstas.github.io/narezki/anim_08.mp4",
-  "title": "За что ты на самом деле платишь ментору",
-  "text": "Вся информация есть в открытом доступе. Тогда за что платят? Ответ в ролике.\n\n#shorts #тестировщик #qa #айти #itpunk"
+  "key": "tiktok-mem_12",
+  "network": "tiktok",
+  "channelId": "6b2a30d601be4a856cadaf13",
+  "dueAt": "2027-01-11T12:00:00+03:00",
+  "video": "https://mentorstas.github.io/narezki/mem_12.mp4",
+  "title": "Когда стал незаменимым сотрудником",
+  "text": "Ноут в отпуск берёшь или оставляешь дома?\n\n#тестировщик #qa #айти #вайти #itpunk"
  }
 ]
